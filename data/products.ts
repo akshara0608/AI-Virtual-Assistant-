@@ -1,0 +1,58 @@
+import type { Product } from '../types';
+
+export const products: Product[] = [
+  {
+    id: 'gid://shopify/Product/1001',
+    name: 'Classic White Tee',
+    category: 'Tops',
+    price: 1500,
+    description: 'A timeless crewneck t-shirt made from premium, soft-touch cotton for ultimate comfort.',
+    image: 'https://images.unsplash.com/photo-1581655353564-df123a164d17?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600',
+    sizes: ['S', 'M', 'L', 'XL'],
+  },
+  {
+    id: 'gid://shopify/Product/1002',
+    name: 'Vintage Blue Jeans',
+    category: 'Bottoms',
+    price: 4500,
+    description: 'Perfectly faded straight-leg jeans with a comfortable mid-rise fit for a classic look.',
+    image: 'https://images.unsplash.com/photo-1602293589923-7e2524a0ce12?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600',
+    sizes: ['28', '30', '32', '34', '36'],
+  },
+  {
+    id: 'gid://shopify/Product/1003',
+    name: 'Cozy Knit Sweater',
+    category: 'Knitwear',
+    price: 3800,
+    description: 'A soft, chunky-knit sweater perfect for chilly days, made from a warm wool blend.',
+    image: 'https://images.unsplash.com/photo-1519733942442-69f501163f35?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600',
+    sizes: ['S', 'M', 'L'],
+  },
+  {
+    id: 'gid://shopify/Product/1004',
+    name: 'Linen Summer Dress',
+    category: 'Dresses',
+    price: 5200,
+    description: 'An airy and elegant linen midi dress, ideal for warm weather and sunny afternoons.',
+    image: 'https://images.unsplash.com/photo-1594744805342-9301275ce049?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600',
+    sizes: ['XS', 'S', 'M', 'L'],
+  },
+  {
+    id: 'gid://shopify/Product/1005',
+    name: 'Leather Biker Jacket',
+    category: 'Outerwear',
+    price: 12500,
+    description: 'A classic, edgy biker jacket crafted from genuine leather with silver-tone hardware.',
+    image: 'https://images.unsplash.com/photo-1521102033069-a29235773269?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600',
+    sizes: ['S', 'M', 'L', 'XL'],
+  },
+  {
+    id: 'gid://shopify/Product/1006',
+    name: 'Tailored Chino Shorts',
+    category: 'Bottoms',
+    price: 2800,
+    description: 'Smart and versatile chino shorts that hit just above the knee, perfect for casual outings.',
+    image: 'https://images.unsplash.com/photo-1622521952059-a7566236683f?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600',
+    sizes: ['30', '32', '34', '36'],
+  },
+];

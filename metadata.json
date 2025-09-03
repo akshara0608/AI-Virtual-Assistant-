@@ -1,0 +1,5 @@
+{
+  "name": "AI Virtual Shopping Assistant",
+  "description": "An AI-powered virtual shopping assistant that provides personalized product recommendations and manages your shopping cart through a conversational chat interface, using Gemini for natural language understanding.",
+  "requestFramePermissions": []
+}
